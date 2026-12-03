@@ -131,6 +131,13 @@ name {
   font-size: 32px;
 }
 
+.tagline {
+  text-align: center;
+  color: var(--muted);
+  font-size: 16px;
+  margin: -8px 0 18px;
+}
+
 .one {
   width: 160px;
   position: relative;
